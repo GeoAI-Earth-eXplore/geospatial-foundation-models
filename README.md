@@ -31,6 +31,7 @@ The goal of this repository is to make relevant foundation models easier to disc
 | [AgriFM](https://github.com/flyakon/AgriFM) | Foundation model focused on agricultural remote sensing and downstream geospatial applications. | Research project | Agricultural Earth observation | Open / research |
 | [AlphaEarth Foundations](https://deepmind.google/discover/blog/alphaearth-foundations-helps-map-our-planet-in-unprecedented-detail/) | Earth representation model designed to generate reusable geospatial embeddings for large-scale mapping and analysis. | Google DeepMind | Multisource Earth observation | Research / platform dependent |
 | [FLORO](https://github.com/jorlrodriguezg/floro) | Multimodal geospatial foundation model pretrained across heterogeneous Earth observation data including satellite imagery, SAR, high-resolution imagery, UAV products, and terrain information. | KAUST / collaborators | Multimodal Earth observation / UAV / terrain | Open / research |
+| [Delineate Anything v2](https://github.com/Lavreniuk/Delineate-Anything) | Global resolution-agnostic foundation model for agricultural field-boundary delineation from diverse imagery sources, supporting zero-shot field mapping across countries and spatial resolutions. | Lavreniuk et al. | Agricultural field boundaries / satellite and aerial imagery | Open source / AGPL-3.0 |
 
 ---
 
